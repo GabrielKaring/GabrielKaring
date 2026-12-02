@@ -34,6 +34,11 @@ Desenhei a automação que leva o quadro de tarefas do time para o GitHub, com G
 
 Criei um método ágil para desenvolver com agentes de IA sem abrir mão de rigor. Nasceu no Luxclin e hoje também organiza o trabalho nos três repositórios do SeuConte.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/method-dark.svg">
+  <img alt="Ciclo de cada checkpoint: tarefa, plano aprovado, implementação, revisão e QA, commit humano" src="assets/method-light.svg" width="100%">
+</picture>
+
 - **Plano antes de código:** a tarefa é refinada, dividida em *checkpoints* pequenos e só começa depois da aprovação de uma pessoa.
 - **Um checkpoint por vez:** cada um é implementado por um agente novo, com contexto limpo, enquanto quem coordena só planeja e decide.
 - **TDD quando o repositório pede:** os testes são escritos e vistos falhando antes do código, e ficam num commit próprio no histórico.
@@ -66,6 +71,11 @@ Criei um método ágil para desenvolver com agentes de IA sem abrir mão de rigo
 | [**luxclin-frontend**](https://github.com/GabrielKaring/luxclin-frontend) | Aplicação web e portal do cliente, com BFF que guarda o token em cookie `httpOnly` | Next.js 15 · React 19 · TypeScript |
 | [**luxclin-ml-service**](https://github.com/GabrielKaring/luxclin-ml-service) | Serviço preditivo em rede interna, com critério de aceite fixado antes da medição | Python · FastAPI |
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/arch-dark.svg">
+  <img alt="Duas reservas do mesmo horário ao mesmo tempo: uma recebe 201, a outra é recusada pelo banco com 409" src="assets/arch-light.svg" width="100%">
+</picture>
+
 **Decisões de engenharia que mais me orgulham**
 
 - **Nenhum recurso é reservado duas vezes, mesmo sob concorrência.** A validação em PHP produz a mensagem para o usuário, travas de linha serializam as requisições, e quem garante de fato é uma *exclusion constraint* GiST no PostgreSQL. Um teste de concorrência prova isso.
@@ -73,23 +83,19 @@ Criei um método ágil para desenvolver com agentes de IA sem abrir mão de rigo
 - **Qualidade cobrada pelo pipeline.** O *merge* é bloqueado abaixo de 80% de cobertura global (90% em agenda e financeiro) e pelo *quality gate* do SonarCloud. O deploy é por imagem versionada por SHA, com rollback automático se a verificação de saúde falhar.
 - **Decisões registradas.** 27 ADRs e 44 documentos de arquitetura versionados junto ao código.
 
-`6.770 testes automatizados` · `95% de cobertura na API` · `1.054 commits` · `3 repositórios com CI/CD próprio`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img alt="6.770 testes automatizados, 95% de cobertura na API, 1.054 commits, 27 ADRs" src="assets/stats-light.svg" width="100%">
+</picture>
 
 ---
 
 ## 🧰 Stack
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Stack: PHP, Laravel, TypeScript, Next.js, React, Expo, Python, FastAPI, PostgreSQL, Redis, Docker, GitHub Actions" src="assets/stack-light.svg" width="100%">
+</picture>
 
 ## 📚 Outros projetos
 

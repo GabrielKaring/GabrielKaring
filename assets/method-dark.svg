@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Ciclo do checkpoint: tarefa, plano, implementação, revisão e QA, commit humano">
+<title>Ciclo do checkpoint: tarefa, plano, implementação, revisão e QA, commit humano</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+  <linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#e5484d"/><stop offset="1" stop-color="#f2994a"/></linearGradient>
+</defs>
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'DejaVu Sans Mono',Menlo,Consolas,monospace} 
+      .box{fill:#161b22;stroke:#30363d;stroke-width:2}
+      .tt{font-size:22px;font-weight:700;fill:#f0f6fc}
+      .ss{font-size:16px;fill:#8b949e}
+      .trk{stroke:#30363d;stroke-width:3;stroke-dasharray:2 10;stroke-linecap:round}
+      .node{fill:#30363d}
+      .tok{animation:tok 12s cubic-bezier(.6,0,.3,1) infinite}
+      .gate{fill:#161b22;stroke:#30363d;stroke-width:2;animation:gate 12s infinite}
+      .gdot{fill:#30363d;animation:gdot 12s infinite}
+      .g2{animation-delay:.35s}
+      .badge{opacity:0;animation:badge 12s infinite}
+      .done{opacity:0;animation:done 12s infinite}
+      @keyframes gate{0%,58%{stroke:#30363d}62%,96%{stroke:#3fb950}100%{stroke:#30363d}}
+      @keyframes gdot{0%,60%{fill:#30363d}64%,96%{fill:#3fb950}100%{fill:#30363d}}
+      @keyframes badge{0%,24%{opacity:0;transform:translateY(6px)}27%,96%{opacity:1;transform:none}100%{opacity:0}}
+      @keyframes done{0%,86%{opacity:0;transform:scale(.8)}89%,96%{opacity:1;transform:none}100%{opacity:0}}
+    @keyframes tok{0%{transform:translateX(0px)}12%{transform:translateX(0px)}18%{transform:translateX(235px)}32%{transform:translateX(235px)}38%{transform:translateX(470px)}52%{transform:translateX(470px)}58%{transform:translateX(705px)}76%{transform:translateX(705px)}82%{transform:translateX(950px)}96%{transform:translateX(950px)}97%{opacity:1;transform:translateX(950px)}99%{opacity:0;transform:translateX(950px)}100%{opacity:0;transform:none}}.h0{animation:h0 12s infinite}@keyframes h0{0%,0%{stroke:#30363d}1%,12%{stroke:#e5484d}15%,100%{stroke:#30363d}}.h1{animation:h1 12s infinite}@keyframes h1{0%,16%{stroke:#30363d}19%,32%{stroke:#e5484d}35%,100%{stroke:#30363d}}.h2{animation:h2 12s infinite}@keyframes h2{0%,36%{stroke:#30363d}39%,52%{stroke:#e5484d}55%,100%{stroke:#30363d}}.h3{animation:h3 12s infinite}@keyframes h3{0%,56%{stroke:#30363d}59%,76%{stroke:#e5484d}79%,100%{stroke:#30363d}}.h4{animation:h4 12s infinite}@keyframes h4{0%,80%{stroke:#30363d}83%,96%{stroke:#e5484d}99%,100%{stroke:#30363d}} @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="1199" height="299" rx="16" fill="none" stroke="#30363d"/>
+<text x="40" y="44" style="font-size:15px;font-weight:700;letter-spacing:2px;fill:#8b949e">CADA CHECKPOINT PASSA POR ESTE CICLO</text>
+<line class="trk" x1="120" y1="238" x2="1070" y2="238"/>
+<circle class="node" cx="120" cy="238" r="6"/>
+<rect class="box h0" x="20" y="72" width="200" height="126" rx="14"/>
+<text class="tt" x="120" y="118" text-anchor="middle">Tarefa</text>
+<text class="ss" x="120" y="148" text-anchor="middle">refinada antes de</text>
+<text class="ss" x="120" y="170" text-anchor="middle">virar código</text>
+<circle class="node" cx="355" cy="238" r="6"/>
+<rect class="box h1" x="255" y="72" width="200" height="126" rx="14"/>
+<text class="tt" x="355" y="118" text-anchor="middle">Plano</text>
+<text class="ss" x="355" y="148" text-anchor="middle">dividido em</text>
+<text class="ss" x="355" y="170" text-anchor="middle">checkpoints</text>
+<circle class="node" cx="590" cy="238" r="6"/>
+<rect class="box h2" x="490" y="72" width="200" height="126" rx="14"/>
+<text class="tt" x="590" y="118" text-anchor="middle">Implementação</text>
+<text class="ss" x="590" y="148" text-anchor="middle">agente novo,</text>
+<text class="ss" x="590" y="170" text-anchor="middle">contexto limpo</text>
+<circle class="node" cx="825" cy="238" r="6"/>
+<rect class="gate h3" x="725" y="72" width="200" height="58" rx="12"/>
+<circle class="gdot" cx="749" cy="101" r="9"/>
+<text class="tt" x="767" y="98" style="font-size:19px">Revisão</text>
+<text class="ss" x="767" y="118" style="font-size:14px">presa ao diff</text>
+<rect class="gate h3 g2" x="725" y="140" width="200" height="58" rx="12"/>
+<circle class="gdot g2" cx="749" cy="169" r="9"/>
+<text class="tt" x="767" y="166" style="font-size:19px">QA</text>
+<text class="ss" x="767" y="186" style="font-size:14px">testes verdes</text>
+<circle class="node" cx="1070" cy="238" r="6"/>
+<rect class="box h4" x="970" y="72" width="200" height="126" rx="14"/>
+<text class="tt" x="1070" y="118" text-anchor="middle">Commit</text>
+<text class="ss" x="1070" y="148" text-anchor="middle">feito por</text>
+<text class="ss" x="1070" y="170" text-anchor="middle">uma pessoa</text>
+<g class="badge"><rect x="297" y="58" width="116" height="28" rx="14" fill="#3fb950"/><text x="355" y="78" text-anchor="middle" style="font-size:14px;font-weight:700;fill:#fff">✓ aprovado</text></g>
+<g class="done" style="transform-origin:1070px 72px"><rect x="1008" y="58" width="124" height="28" rx="14" fill="url(#ac)"/><text x="1070" y="78" text-anchor="middle" class="mono" style="font-size:14px;font-weight:700;fill:#fff">PRONTO</text></g>
+<g class="tok"><rect x="105" y="223" width="30" height="30" rx="8" fill="url(#ac)"/><path d="M114 238 l4 4 l8 -9" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="40" y="284" class="ss" style="font-size:15px">Os dois portões precisam estar verdes para a tarefa ser dada como pronta. Qualquer edição depois da aprovação apaga o verde.</text>
+</svg>

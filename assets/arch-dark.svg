@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Duas reservas concorrentes no Luxclin: uma recebe 201, a outra é recusada pelo banco com 409">
+<title>Duas reservas concorrentes no Luxclin: uma recebe 201, a outra é recusada pelo banco com 409</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#161b22"/></linearGradient>
+  <linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#e5484d"/><stop offset="1" stop-color="#f2994a"/></linearGradient>
+</defs>
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'DejaVu Sans Mono',Menlo,Consolas,monospace} 
+      .box{fill:#161b22;stroke:#30363d;stroke-width:2}
+      .tt{font-size:21px;font-weight:700;fill:#f0f6fc}
+      .ss{font-size:15px;fill:#8b949e}
+      .ln{stroke:#30363d;stroke-width:3}
+      .a{animation:a 9s cubic-bezier(.5,0,.5,1) infinite}
+      .b{animation:b 9s cubic-bezier(.5,0,.5,1) infinite}
+      .ok{opacity:0;animation:ok 9s infinite}
+      .no{opacity:0;animation:no 9s infinite}
+      .db{animation:db 9s infinite}
+      @keyframes a{0%{transform:translateX(0);opacity:0}3%{opacity:1}32%,34%{transform:translateX(730px);opacity:1}36%,100%{transform:translateX(730px);opacity:0}}
+      @keyframes b{0%,8%{transform:translateX(0);opacity:0}11%{opacity:1}40%{transform:translateX(690px)}42%{transform:translateX(676px)}44%{transform:translateX(690px)}46%{transform:translateX(676px)}48%,66%{transform:translateX(684px);opacity:1}74%,100%{transform:translateX(684px);opacity:0}}
+      @keyframes ok{0%,30%{opacity:0;transform:translateY(8px)}34%,82%{opacity:1;transform:none}88%,100%{opacity:0}}
+      @keyframes no{0%,40%{opacity:0;transform:translateY(8px)}44%,82%{opacity:1;transform:none}88%,100%{opacity:0}}
+      @keyframes db{0%,39%{stroke:#30363d}41%,50%{stroke:#f85149}56%,100%{stroke:#30363d}}
+     @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="1199" height="299" rx="16" fill="none" stroke="#30363d"/>
+<text x="40" y="44" style="font-size:15px;font-weight:700;letter-spacing:2px;fill:#8b949e">DUAS RESERVAS DO MESMO HORÁRIO, AO MESMO TEMPO</text>
+<line class="ln" x1="230" y1="150" x2="330" y2="150"/>
+<path d="M318 143 l12 7 l-12 7z" fill="#30363d"/>
+<line class="ln" x1="530" y1="150" x2="630" y2="150"/>
+<path d="M618 143 l12 7 l-12 7z" fill="#30363d"/>
+<line class="ln" x1="830" y1="150" x2="950" y2="150"/>
+<path d="M938 143 l12 7 l-12 7z" fill="#30363d"/>
+<g class="a"><circle cx="240" cy="150" r="10" fill="#3fb950"/></g>
+<g class="b"><circle cx="240" cy="150" r="10" fill="#f2994a"/></g>
+<rect class="box" x="30" y="100" width="200" height="100" rx="14"/>
+<text class="tt" x="130" y="144" text-anchor="middle">Navegador</text>
+<text class="ss" x="130" y="172" text-anchor="middle">cliente da clínica</text>
+<rect class="box" x="330" y="100" width="200" height="100" rx="14"/>
+<text class="tt" x="430" y="144" text-anchor="middle">Web + BFF</text>
+<text class="ss" x="430" y="172" text-anchor="middle">token em cookie httpOnly</text>
+<rect class="box" x="630" y="100" width="200" height="100" rx="14"/>
+<text class="tt" x="730" y="144" text-anchor="middle">API Laravel</text>
+<text class="ss" x="730" y="172" text-anchor="middle">escopo por clínica</text>
+<rect class="box db" x="950" y="100" width="200" height="100" rx="14"/>
+<text class="tt" x="1050" y="144" text-anchor="middle">PostgreSQL</text>
+<text class="ss" x="1050" y="172" text-anchor="middle">exclusion constraint GiST</text>
+<g class="ok"><rect x="950" y="214" width="200" height="32" rx="16" fill="#3fb950"/><text x="1050" y="236" text-anchor="middle" class="mono" style="font-size:15px;font-weight:700;fill:#fff">201 · reservado</text></g>
+<g class="no"><rect x="950" y="254" width="200" height="32" rx="16" fill="#f85149"/><text x="1050" y="276" text-anchor="middle" class="mono" style="font-size:15px;font-weight:700;fill:#fff">409 · ocupado</text></g>
+<text x="40" y="242" class="ss" style="font-size:16px">A primeira reserva passa.</text>
+<text x="40" y="266" class="ss" style="font-size:16px">A segunda é recusada pelo próprio banco, mesmo que o código erre,</text>
+<text x="40" y="288" class="ss" style="font-size:16px">e volta com sugestões de horário livre.</text>
+</svg>

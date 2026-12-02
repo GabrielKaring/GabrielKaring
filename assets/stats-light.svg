@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="6.770 testes automatizados, 95% de cobertura na API, 1.054 commits, 27 ADRs">
+<title>6.770 testes automatizados, 95% de cobertura na API, 1.054 commits, 27 ADRs</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f6f8fa"/></linearGradient>
+  <linearGradient id="ac" x1="0" x2="1"><stop offset="0" stop-color="#c00000"/><stop offset="1" stop-color="#d9730d"/></linearGradient>
+</defs>
+<style>text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,'DejaVu Sans Mono',Menlo,Consolas,monospace} .card{fill:#ffffff;stroke:#d0d7de;stroke-width:2}
+      .num{font-size:46px;font-weight:700;fill:url(#ac)}
+      .lab{font-size:17px;fill:#59636e}
+      .f{opacity:0}
+      @keyframes flash{0%,100%{opacity:1}}
+      @keyframes stay{to{opacity:1}}
+      @keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+      .in{animation:rise .6s ease-out both} @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect width="1200" height="170" rx="16" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="1199" height="169" rx="16" fill="none" stroke="#d0d7de"/>
+<g class="in" style="animation-delay:0.00s">
+<rect class="card" x="30" y="25" width="270" height="120" rx="14"/>
+<rect x="30" y="25" width="6" height="120" rx="3" fill="url(#ac)"/>
+<text class="num f" style="animation:flash 0.067s linear 0.300s" x="165.0" y="95" text-anchor="middle">811</text>
+<text class="num f" style="animation:flash 0.067s linear 0.367s" x="165.0" y="95" text-anchor="middle">1.555</text>
+<text class="num f" style="animation:flash 0.067s linear 0.433s" x="165.0" y="95" text-anchor="middle">2.235</text>
+<text class="num f" style="animation:flash 0.067s linear 0.500s" x="165.0" y="95" text-anchor="middle">2.852</text>
+<text class="num f" style="animation:flash 0.067s linear 0.567s" x="165.0" y="95" text-anchor="middle">3.411</text>
+<text class="num f" style="animation:flash 0.067s linear 0.633s" x="165.0" y="95" text-anchor="middle">3.914</text>
+<text class="num f" style="animation:flash 0.067s linear 0.700s" x="165.0" y="95" text-anchor="middle">4.364</text>
+<text class="num f" style="animation:flash 0.067s linear 0.767s" x="165.0" y="95" text-anchor="middle">4.764</text>
+<text class="num f" style="animation:flash 0.067s linear 0.833s" x="165.0" y="95" text-anchor="middle">5.117</text>
+<text class="num f" style="animation:flash 0.067s linear 0.900s" x="165.0" y="95" text-anchor="middle">5.426</text>
+<text class="num f" style="animation:flash 0.067s linear 0.967s" x="165.0" y="95" text-anchor="middle">5.694</text>
+<text class="num f" style="animation:flash 0.067s linear 1.033s" x="165.0" y="95" text-anchor="middle">5.924</text>
+<text class="num f" style="animation:flash 0.067s linear 1.100s" x="165.0" y="95" text-anchor="middle">6.118</text>
+<text class="num f" style="animation:flash 0.067s linear 1.167s" x="165.0" y="95" text-anchor="middle">6.280</text>
+<text class="num f" style="animation:flash 0.067s linear 1.233s" x="165.0" y="95" text-anchor="middle">6.413</text>
+<text class="num f" style="animation:flash 0.067s linear 1.300s" x="165.0" y="95" text-anchor="middle">6.519</text>
+<text class="num f" style="animation:flash 0.067s linear 1.367s" x="165.0" y="95" text-anchor="middle">6.602</text>
+<text class="num f" style="animation:flash 0.067s linear 1.433s" x="165.0" y="95" text-anchor="middle">6.664</text>
+<text class="num f" style="animation:flash 0.067s linear 1.500s" x="165.0" y="95" text-anchor="middle">6.709</text>
+<text class="num f" style="animation:flash 0.067s linear 1.567s" x="165.0" y="95" text-anchor="middle">6.739</text>
+<text class="num f" style="animation:flash 0.067s linear 1.633s" x="165.0" y="95" text-anchor="middle">6.757</text>
+<text class="num f" style="animation:flash 0.067s linear 1.700s" x="165.0" y="95" text-anchor="middle">6.766</text>
+<text class="num f" style="animation:flash 0.067s linear 1.767s" x="165.0" y="95" text-anchor="middle">6.770</text>
+<text class="num f" style="animation:stay .01s linear 1.833s forwards" x="165.0" y="95" text-anchor="middle">6.770</text>
+<text class="lab" x="165.0" y="126" text-anchor="middle">testes automatizados</text></g>
+<g class="in" style="animation-delay:0.12s">
+<rect class="card" x="320" y="25" width="270" height="120" rx="14"/>
+<rect x="320" y="25" width="6" height="120" rx="3" fill="url(#ac)"/>
+<text class="num f" style="animation:flash 0.067s linear 0.300s" x="455.0" y="95" text-anchor="middle">11%</text>
+<text class="num f" style="animation:flash 0.067s linear 0.367s" x="455.0" y="95" text-anchor="middle">22%</text>
+<text class="num f" style="animation:flash 0.067s linear 0.433s" x="455.0" y="95" text-anchor="middle">31%</text>
+<text class="num f" style="animation:flash 0.067s linear 0.500s" x="455.0" y="95" text-anchor="middle">40%</text>
+<text class="num f" style="animation:flash 0.067s linear 0.567s" x="455.0" y="95" text-anchor="middle">48%</text>
+<text class="num f" style="animation:flash 0.067s linear 0.633s" x="455.0" y="95" text-anchor="middle">55%</text>
+<text class="num f" style="animation:flash 0.067s linear 0.700s" x="455.0" y="95" text-anchor="middle">61%</text>
+<text class="num f" style="animation:flash 0.067s linear 0.767s" x="455.0" y="95" text-anchor="middle">67%</text>
+<text class="num f" style="animation:flash 0.067s linear 0.833s" x="455.0" y="95" text-anchor="middle">72%</text>
+<text class="num f" style="animation:flash 0.067s linear 0.900s" x="455.0" y="95" text-anchor="middle">76%</text>
+<text class="num f" style="animation:flash 0.067s linear 0.967s" x="455.0" y="95" text-anchor="middle">80%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.033s" x="455.0" y="95" text-anchor="middle">83%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.100s" x="455.0" y="95" text-anchor="middle">86%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.167s" x="455.0" y="95" text-anchor="middle">88%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.233s" x="455.0" y="95" text-anchor="middle">90%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.300s" x="455.0" y="95" text-anchor="middle">91%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.367s" x="455.0" y="95" text-anchor="middle">93%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.433s" x="455.0" y="95" text-anchor="middle">94%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.500s" x="455.0" y="95" text-anchor="middle">94%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.567s" x="455.0" y="95" text-anchor="middle">95%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.633s" x="455.0" y="95" text-anchor="middle">95%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.700s" x="455.0" y="95" text-anchor="middle">95%</text>
+<text class="num f" style="animation:flash 0.067s linear 1.767s" x="455.0" y="95" text-anchor="middle">95%</text>
+<text class="num f" style="animation:stay .01s linear 1.833s forwards" x="455.0" y="95" text-anchor="middle">95%</text>
+<text class="lab" x="455.0" y="126" text-anchor="middle">de cobertura na API</text></g>
+<g class="in" style="animation-delay:0.24s">
+<rect class="card" x="610" y="25" width="270" height="120" rx="14"/>
+<rect x="610" y="25" width="6" height="120" rx="3" fill="url(#ac)"/>
+<text class="num f" style="animation:flash 0.067s linear 0.300s" x="745.0" y="95" text-anchor="middle">126</text>
+<text class="num f" style="animation:flash 0.067s linear 0.367s" x="745.0" y="95" text-anchor="middle">242</text>
+<text class="num f" style="animation:flash 0.067s linear 0.433s" x="745.0" y="95" text-anchor="middle">348</text>
+<text class="num f" style="animation:flash 0.067s linear 0.500s" x="745.0" y="95" text-anchor="middle">444</text>
+<text class="num f" style="animation:flash 0.067s linear 0.567s" x="745.0" y="95" text-anchor="middle">531</text>
+<text class="num f" style="animation:flash 0.067s linear 0.633s" x="745.0" y="95" text-anchor="middle">609</text>
+<text class="num f" style="animation:flash 0.067s linear 0.700s" x="745.0" y="95" text-anchor="middle">679</text>
+<text class="num f" style="animation:flash 0.067s linear 0.767s" x="745.0" y="95" text-anchor="middle">742</text>
+<text class="num f" style="animation:flash 0.067s linear 0.833s" x="745.0" y="95" text-anchor="middle">797</text>
+<text class="num f" style="animation:flash 0.067s linear 0.900s" x="745.0" y="95" text-anchor="middle">845</text>
+<text class="num f" style="animation:flash 0.067s linear 0.967s" x="745.0" y="95" text-anchor="middle">886</text>
+<text class="num f" style="animation:flash 0.067s linear 1.033s" x="745.0" y="95" text-anchor="middle">922</text>
+<text class="num f" style="animation:flash 0.067s linear 1.100s" x="745.0" y="95" text-anchor="middle">953</text>
+<text class="num f" style="animation:flash 0.067s linear 1.167s" x="745.0" y="95" text-anchor="middle">978</text>
+<text class="num f" style="animation:flash 0.067s linear 1.233s" x="745.0" y="95" text-anchor="middle">998</text>
+<text class="num f" style="animation:flash 0.067s linear 1.300s" x="745.0" y="95" text-anchor="middle">1.015</text>
+<text class="num f" style="animation:flash 0.067s linear 1.367s" x="745.0" y="95" text-anchor="middle">1.028</text>
+<text class="num f" style="animation:flash 0.067s linear 1.433s" x="745.0" y="95" text-anchor="middle">1.038</text>
+<text class="num f" style="animation:flash 0.067s linear 1.500s" x="745.0" y="95" text-anchor="middle">1.044</text>
+<text class="num f" style="animation:flash 0.067s linear 1.567s" x="745.0" y="95" text-anchor="middle">1.049</text>
+<text class="num f" style="animation:flash 0.067s linear 1.633s" x="745.0" y="95" text-anchor="middle">1.052</text>
+<text class="num f" style="animation:flash 0.067s linear 1.700s" x="745.0" y="95" text-anchor="middle">1.053</text>
+<text class="num f" style="animation:flash 0.067s linear 1.767s" x="745.0" y="95" text-anchor="middle">1.054</text>
+<text class="num f" style="animation:stay .01s linear 1.833s forwards" x="745.0" y="95" text-anchor="middle">1.054</text>
+<text class="lab" x="745.0" y="126" text-anchor="middle">commits no Luxclin</text></g>
+<g class="in" style="animation-delay:0.36s">
+<rect class="card" x="900" y="25" width="270" height="120" rx="14"/>
+<rect x="900" y="25" width="6" height="120" rx="3" fill="url(#ac)"/>
+<text class="num f" style="animation:flash 0.067s linear 0.300s" x="1035.0" y="95" text-anchor="middle">3</text>
+<text class="num f" style="animation:flash 0.067s linear 0.367s" x="1035.0" y="95" text-anchor="middle">6</text>
+<text class="num f" style="animation:flash 0.067s linear 0.433s" x="1035.0" y="95" text-anchor="middle">9</text>
+<text class="num f" style="animation:flash 0.067s linear 0.500s" x="1035.0" y="95" text-anchor="middle">11</text>
+<text class="num f" style="animation:flash 0.067s linear 0.567s" x="1035.0" y="95" text-anchor="middle">14</text>
+<text class="num f" style="animation:flash 0.067s linear 0.633s" x="1035.0" y="95" text-anchor="middle">16</text>
+<text class="num f" style="animation:flash 0.067s linear 0.700s" x="1035.0" y="95" text-anchor="middle">17</text>
+<text class="num f" style="animation:flash 0.067s linear 0.767s" x="1035.0" y="95" text-anchor="middle">19</text>
+<text class="num f" style="animation:flash 0.067s linear 0.833s" x="1035.0" y="95" text-anchor="middle">20</text>
+<text class="num f" style="animation:flash 0.067s linear 0.900s" x="1035.0" y="95" text-anchor="middle">22</text>
+<text class="num f" style="animation:flash 0.067s linear 0.967s" x="1035.0" y="95" text-anchor="middle">23</text>
+<text class="num f" style="animation:flash 0.067s linear 1.033s" x="1035.0" y="95" text-anchor="middle">24</text>
+<text class="num f" style="animation:flash 0.067s linear 1.100s" x="1035.0" y="95" text-anchor="middle">24</text>
+<text class="num f" style="animation:flash 0.067s linear 1.167s" x="1035.0" y="95" text-anchor="middle">25</text>
+<text class="num f" style="animation:flash 0.067s linear 1.233s" x="1035.0" y="95" text-anchor="middle">26</text>
+<text class="num f" style="animation:flash 0.067s linear 1.300s" x="1035.0" y="95" text-anchor="middle">26</text>
+<text class="num f" style="animation:flash 0.067s linear 1.367s" x="1035.0" y="95" text-anchor="middle">26</text>
+<text class="num f" style="animation:flash 0.067s linear 1.433s" x="1035.0" y="95" text-anchor="middle">27</text>
+<text class="num f" style="animation:flash 0.067s linear 1.500s" x="1035.0" y="95" text-anchor="middle">27</text>
+<text class="num f" style="animation:flash 0.067s linear 1.567s" x="1035.0" y="95" text-anchor="middle">27</text>
+<text class="num f" style="animation:flash 0.067s linear 1.633s" x="1035.0" y="95" text-anchor="middle">27</text>
+<text class="num f" style="animation:flash 0.067s linear 1.700s" x="1035.0" y="95" text-anchor="middle">27</text>
+<text class="num f" style="animation:flash 0.067s linear 1.767s" x="1035.0" y="95" text-anchor="middle">27</text>
+<text class="num f" style="animation:stay .01s linear 1.833s forwards" x="1035.0" y="95" text-anchor="middle">27</text>
+<text class="lab" x="1035.0" y="126" text-anchor="middle">decisões em ADRs</text></g>
+</svg>
