@@ -1,17 +1,49 @@
 ### Olá, eu sou o Gabriel 👋
 
-Graduando em **Engenharia de Software** na Católica de SC, trabalhando no **SeuConte**, da Save Company ([@Save-Automacoes](https://github.com/Save-Automacoes)). Eu construo software de ponta a ponta: modelo os dados, escrevo a API e a interface, monto o pipeline e coloco em produção numa VPS que eu mesmo opero.
+Desenvolvedor full-stack no **SeuConte**, da Save Company, e graduando em **Engenharia de Software** na Católica de SC. Atuo nas três frentes do produto (API, web e app) e também no processo que faz o time entregar: a automação do fluxo de trabalho no GitHub e um método de desenvolvimento com agentes de IA que eu criei.
 
-**O que eu faço bem**
+---
+
+## 💼 No SeuConte
+
+SaaS que conecta escritórios de contabilidade às empresas clientes: gestão de carteira, monitoramento fiscal, open finance e atendimento em tempo real. Trabalho nos três repositórios do produto:
+
+| Frente | O que eu faço | Stack |
+|---|---|---|
+| **API** | Regras de negócio, autenticação OAuth2, eventos em tempo real e testes automatizados | Laravel 12 · PHP 8.3 · Passport · Reverb · Pest |
+| **Web** | Painel do escritório e do cliente, com BFF e sessão em cookie `httpOnly` | Next.js 16 · React 19 · TypeScript · TanStack Query |
+| **App** | Aplicativo do cliente final, com protótipos de tela no runtime nativo | React Native · Expo · NativeWind |
+
+## ⚙️ Automação do fluxo no GitHub
+
+Desenhei a automação que leva o quadro de tarefas do time para o GitHub, com GitHub Actions e a API do Projects:
+
+- **O quadro se move sozinho** a partir do que acontece nos repositórios: branch criada, PR aberto, review pedido ou aprovado, merge na branch de release.
+- **Todo PR aponta para uma tarefa.** Um *status check* barra o PR sem vínculo válido, e o PR é atribuído e classificado automaticamente.
+- **Horas e dependências:** as horas lançadas nos comentários da issue são somadas no quadro, e quem estava bloqueado é avisado quando a tarefa que o travava fecha.
+- **Métricas de fluxo toda semana:** relatório gerado sozinho com vazão, *lead time*, *cycle time*, retrabalho e horas.
+- **Notas de entrega e de release** escritas automaticamente quando um marco fecha ou uma tarefa chega à release.
+- **Padrões da organização:** um modelo único de tarefa (história, bug, spike) e de *pull request* para os três repositórios.
+
+## 🧭 Método de desenvolvimento com agentes de IA
+
+Criei um método ágil para desenvolver com agentes de IA sem abrir mão de rigor. Nasceu no Luxclin e hoje também organiza o trabalho nos três repositórios do SeuConte.
+
+- **Plano antes de código:** a tarefa é refinada, dividida em *checkpoints* pequenos e só começa depois da aprovação de uma pessoa.
+- **Um checkpoint por vez:** cada um é implementado por um agente novo, com contexto limpo, enquanto quem coordena só planeja e decide.
+- **TDD quando o repositório pede:** os testes são escritos e vistos falhando antes do código, e ficam num commit próprio no histórico.
+- **Revisão e QA como portões:** os dois rodam em paralelo a cada checkpoint, e a aprovação fica presa ao diff que foi revisado. Qualquer edição depois disso invalida a aprovação, e a tarefa não pode ser dada como pronta sem os dois verdes.
+- **Rigor proporcional ao risco:** a criticidade da mudança (de baixa a crítica) calibra a profundidade da revisão e dos testes. Há um fluxo expresso para mudanças sobre uma base já assentada.
+- **O agente propõe, a pessoa decide:** quem faz o commit de cada checkpoint é sempre um humano.
+
+## 🛠️ O que eu faço bem
 
 - 🏗️ **Backend e arquitetura:** APIs REST em Laravel e FastAPI, sistemas multi-tenant, regras de negócio garantidas no banco (constraints, travas, transações) e não só na tela.
-- 🖥️ **Frontend:** Next.js e React com TypeScript estrito, padrão BFF para manter o token longe do navegador.
-- 🚀 **Entrega:** Docker Compose, GitHub Actions com *quality gate*, deploy por imagem versionada e rollback automático, Sentry e *health check* do que roda em segundo plano.
+- 🖥️ **Frontend e mobile:** Next.js e React com TypeScript estrito, padrão BFF para manter o token longe do navegador, e apps em React Native com Expo.
+- 🚀 **Entrega:** Docker, GitHub Actions com *quality gate*, deploy por imagem versionada com rollback automático, Sentry e monitoramento de saúde.
 - 🧪 **Qualidade:** testes que exercitam regra de negócio, incluindo testes de concorrência, com cobertura mínima cobrada no *merge*.
 - 🤖 **IA e dados:** do notebook ao serviço. Modelos preditivos com critério de aceite fixado antes da medição, MLOps e agentes de IA.
-- 📐 **Método:** requisitos no formato IEEE 830 / ISO-IEC-IEEE 29148, ADRs, um card por entrega e *pull request* revisado. Também uso agentes de IA no meu fluxo de desenvolvimento, com regras e revisão.
-
-**Como eu penso:** uma garantia só vale quando está na camada mais baixa possível. A tela dá a mensagem boa, mas quem impede o erro é o banco.
+- 📐 **Documentação:** requisitos no formato IEEE 830 / ISO-IEC-IEEE 29148 e decisões registradas em ADRs.
 
 ---
 
