@@ -27,7 +27,10 @@ SaaS que conecta escritórios de contabilidade às empresas clientes: gestão de
 
 ## ⚙️ Automação do fluxo no GitHub
 
-Desenhei a automação que leva o quadro de tarefas do time para o GitHub, com GitHub Actions e a API do Projects:
+Desenhei a automação que leva o quadro de tarefas do time para o GitHub, com GitHub Actions e a API do Projects.
+
+<details>
+<summary><b>Ver o que a automação faz</b></summary>
 
 - **O quadro se move sozinho** a partir do que acontece nos repositórios: branch criada, PR aberto, review pedido ou aprovado, merge na branch de release.
 - **Todo PR aponta para uma tarefa.** Um *status check* barra o PR sem vínculo válido, e o PR é atribuído e classificado automaticamente.
@@ -35,6 +38,8 @@ Desenhei a automação que leva o quadro de tarefas do time para o GitHub, com G
 - **Métricas de fluxo toda semana:** relatório gerado sozinho com vazão, *lead time*, *cycle time*, retrabalho e horas.
 - **Notas de entrega e de release** escritas automaticamente quando um marco fecha ou uma tarefa chega à release.
 - **Padrões da organização:** um modelo único de tarefa (história, bug, spike) e de *pull request* para os três repositórios.
+
+</details>
 
 ## 🧭 Método de desenvolvimento com agentes de IA
 
@@ -54,12 +59,19 @@ Criei um método ágil para desenvolver com agentes de IA sem abrir mão de rigo
 
 ## 🛠️ O que eu faço bem
 
+Backend e arquitetura · frontend e mobile · entrega · qualidade · IA e dados · documentação.
+
+<details>
+<summary><b>Ver detalhes</b></summary>
+
 - 🏗️ **Backend e arquitetura:** APIs REST em Laravel e FastAPI, sistemas multi-tenant, regras de negócio garantidas no banco (constraints, travas, transações) e não só na tela.
 - 🖥️ **Frontend e mobile:** Next.js e React com TypeScript estrito, padrão BFF para manter o token longe do navegador, e apps em React Native com Expo.
 - 🚀 **Entrega:** Docker, GitHub Actions com *quality gate*, deploy por imagem versionada com rollback automático, Sentry e monitoramento de saúde.
 - 🧪 **Qualidade:** testes que exercitam regra de negócio, incluindo testes de concorrência, com cobertura mínima cobrada no *merge*.
 - 🤖 **IA e dados:** do notebook ao serviço. Modelos preditivos com critério de aceite fixado antes da medição, MLOps e agentes de IA.
 - 📐 **Documentação:** requisitos no formato IEEE 830 / ISO-IEC-IEEE 29148 e decisões registradas em ADRs.
+
+</details>
 
 ---
 
