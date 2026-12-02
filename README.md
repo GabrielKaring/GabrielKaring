@@ -5,7 +5,7 @@
 
 ### Olá, eu sou o Gabriel 👋
 
-Desenvolvedor full-stack no **SeuConte**, da Save Company, e graduando em **Engenharia de Software** na Católica de SC. Atuo nas três frentes do produto (API, web e app) e também no processo que faz o time entregar: a automação do fluxo de trabalho no GitHub e um método de desenvolvimento com agentes de IA que eu criei.
+Desenvolvedor full-stack no **SeuConte**, da Save Company, e graduando em **Engenharia de Software** na Católica de SC. Atuo nas três frentes do produto (API, web e app) e na automação do fluxo de trabalho do time no GitHub. Nos meus projetos, desenvolvo com um método de agentes de IA que eu criei.
 
 ---
 
@@ -32,7 +32,7 @@ Desenhei a automação que leva o quadro de tarefas do time para o GitHub, com G
 
 ## 🧭 Método de desenvolvimento com agentes de IA
 
-Criei um método ágil para desenvolver com agentes de IA sem abrir mão de rigor. Nasceu no Luxclin e hoje também organiza o trabalho nos três repositórios do SeuConte.
+Criei um método ágil para desenvolver com agentes de IA sem abrir mão de rigor, e é com ele que desenvolvo o Luxclin.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/method-dark.svg">
