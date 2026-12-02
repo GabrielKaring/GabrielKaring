@@ -3,6 +3,12 @@
   <img alt="Gabriel Karing — Full-stack no SeuConte" src="assets/header-light.svg" width="100%">
 </picture>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/gabriel-karing-437738258/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Gabriel%20Karing-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://luxclin.app.br"><img alt="Luxclin em produção" src="https://img.shields.io/badge/Luxclin-em%20produ%C3%A7%C3%A3o-c00000?style=for-the-badge"></a>
+  <a href="https://github.com/GabrielKaring/luxclin"><img alt="Visão geral do Luxclin" src="https://img.shields.io/badge/Luxclin-vis%C3%A3o%20geral-24292f?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
+
 ### Olá, eu sou o Gabriel 👋
 
 Desenvolvedor full-stack no **SeuConte**, da Save Company, e graduando em **Engenharia de Software** na Católica de SC. Atuo nas três frentes do produto (API, web e app) e na automação do fluxo de trabalho do time no GitHub. Nos meus projetos, desenvolvo com um método de agentes de IA que eu criei.
