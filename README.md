@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Gabriel Karing — Full-stack no SeuConte, criador do Luxclin" src="assets/header-light.svg" width="100%">
+</picture>
+
 ### Olá, eu sou o Gabriel 👋
 
 Desenvolvedor full-stack no **SeuConte**, da Save Company, e graduando em **Engenharia de Software** na Católica de SC. Atuo nas três frentes do produto (API, web e app) e também no processo que faz o time entregar: a automação do fluxo de trabalho no GitHub e um método de desenvolvimento com agentes de IA que eu criei.
@@ -90,3 +95,12 @@ Criei um método ágil para desenvolver com agentes de IA sem abrir mão de rigo
 
 - [**projeto-n3-mlops-hotel**](https://github.com/GabrielKaring/projeto-n3-mlops-hotel): análise preditiva e MLOps para prever cancelamento de reservas de hotel.
 - [**agnoAI-Project**](https://github.com/GabrielKaring/agnoAI-Project): agente autônomo de P&D em sistemas de IA, com busca híbrida para evitar links alucinados.
+
+---
+
+## 🐍 Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GabrielKaring/GabrielKaring/output/snake-dark.svg">
+  <img alt="Animação de uma cobra percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/GabrielKaring/GabrielKaring/output/snake.svg" width="100%">
+</picture>
