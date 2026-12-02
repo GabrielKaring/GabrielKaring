@@ -1,6 +1,17 @@
 ### Olá, eu sou o Gabriel 👋
 
-Graduando em **Engenharia de Software** na Católica de SC. Gosto de backend, arquitetura e de levar sistema para produção de verdade: CI, deploy automatizado, observabilidade e testes que pegam bug de regra de negócio.
+Graduando em **Engenharia de Software** na Católica de SC, trabalhando na [@Save-Automacoes](https://github.com/Save-Automacoes). Eu construo software de ponta a ponta: modelo os dados, escrevo a API e a interface, monto o pipeline e coloco em produção numa VPS que eu mesmo opero.
+
+**O que eu faço bem**
+
+- 🏗️ **Backend e arquitetura:** APIs REST em Laravel e FastAPI, sistemas multi-tenant, regras de negócio garantidas no banco (constraints, travas, transações) e não só na tela.
+- 🖥️ **Frontend:** Next.js e React com TypeScript estrito, padrão BFF para manter o token longe do navegador.
+- 🚀 **Entrega:** Docker Compose, GitHub Actions com *quality gate*, deploy por imagem versionada e rollback automático, Sentry e *health check* do que roda em segundo plano.
+- 🧪 **Qualidade:** testes que exercitam regra de negócio, incluindo testes de concorrência, com cobertura mínima cobrada no *merge*.
+- 🤖 **IA e dados:** do notebook ao serviço. Modelos preditivos com critério de aceite fixado antes da medição, MLOps e agentes de IA.
+- 📐 **Método:** requisitos no formato IEEE 830 / ISO-IEC-IEEE 29148, ADRs, um card por entrega e *pull request* revisado. Também uso agentes de IA no meu fluxo de desenvolvimento, com regras e revisão.
+
+**Como eu penso:** uma garantia só vale quando está na camada mais baixa possível. A tela dá a mensagem boa, mas quem impede o erro é o banco.
 
 ---
 
