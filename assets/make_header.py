@@ -6,7 +6,6 @@ from pathlib import Path
 
 PHRASES = [
     "Full-stack no SeuConte",
-    "Criador do Luxclin",
     "Automação de fluxo no GitHub",
     "Desenvolvimento com agentes de IA",
 ]

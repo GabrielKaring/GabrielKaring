@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Gabriel Karing — Full-stack no SeuConte, criador do Luxclin" src="assets/header-light.svg" width="100%">
+  <img alt="Gabriel Karing — Full-stack no SeuConte" src="assets/header-light.svg" width="100%">
 </picture>
 
 ### Olá, eu sou o Gabriel 👋
