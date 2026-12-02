@@ -1,6 +1,6 @@
 ### Olá, eu sou o Gabriel 👋
 
-Graduando em **Engenharia de Software** na Católica de SC, trabalhando na [@Save-Automacoes](https://github.com/Save-Automacoes). Eu construo software de ponta a ponta: modelo os dados, escrevo a API e a interface, monto o pipeline e coloco em produção numa VPS que eu mesmo opero.
+Graduando em **Engenharia de Software** na Católica de SC, trabalhando no **SeuConte**, da Save Company ([@Save-Automacoes](https://github.com/Save-Automacoes)). Eu construo software de ponta a ponta: modelo os dados, escrevo a API e a interface, monto o pipeline e coloco em produção numa VPS que eu mesmo opero.
 
 **O que eu faço bem**
 
