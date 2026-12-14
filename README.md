@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gabriel-karing-437738258/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Gabriel%20Karing-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://luxclin.app.br"><img alt="Luxclin em produção" src="https://img.shields.io/badge/Luxclin-em%20produ%C3%A7%C3%A3o-c00000?style=for-the-badge"></a>
+  <img alt="Luxclin fora de produção" src="https://img.shields.io/badge/Luxclin-fora%20de%20produ%C3%A7%C3%A3o-6e7781?style=for-the-badge">
   <a href="https://github.com/GabrielKaring/luxclin"><img alt="Visão geral do Luxclin" src="https://img.shields.io/badge/Luxclin-vis%C3%A3o%20geral-24292f?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
@@ -43,7 +43,7 @@ Desenhei a automação que leva o quadro de tarefas do time para o GitHub, com G
 
 ## 🧭 Método de desenvolvimento com agentes de IA
 
-Criei um método ágil para desenvolver com agentes de IA sem abrir mão de rigor, e é com ele que desenvolvo o Luxclin.
+Criei um método ágil para desenvolver com agentes de IA sem abrir mão de rigor, e foi com ele que desenvolvi o Luxclin.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/method-dark.svg">
@@ -77,10 +77,10 @@ Backend e arquitetura · frontend e mobile · entrega · qualidade · IA e dados
 
 ## ✨ Em destaque: Luxclin
 
-**Plataforma SaaS multi-tenant para gestão de clínicas de estética:** agenda, prontuário eletrônico, financeiro e portal do cliente. Em produção desde outubro de 2026.
+**Plataforma SaaS multi-tenant para gestão de clínicas de estética:** agenda, prontuário eletrônico, financeiro e portal do cliente. Esteve em produção de outubro a dezembro de 2026; hoje não está mais no ar, mas o código continua aberto.
 
 <p>
-  <a href="https://luxclin.app.br"><img alt="Acessar luxclin.app.br" src="https://img.shields.io/badge/em%20produ%C3%A7%C3%A3o-luxclin.app.br-c00000?style=for-the-badge"></a>
+  <img alt="Fora de produção, código aberto" src="https://img.shields.io/badge/fora%20de%20produ%C3%A7%C3%A3o-c%C3%B3digo%20aberto-6e7781?style=for-the-badge">
 </p>
 
 | Repositório | O que é | Stack |
